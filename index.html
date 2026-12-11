@@ -1,146 +1,132 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <title>Ma Zilin 「马梓林」</title>
-
-    <meta name="author" content="Ma Zilin 「马梓林」">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ma Zilin">
+    <meta name="description" content="Ma Zilin — Software Engineering undergraduate at Northeastern University working toward physicalAGI: VLM and RUA.">
+    <meta name="color-scheme" content="dark">
+    <title>Ma Zilin | 马梓林</title>
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    
+    <link rel="stylesheet" href="stylesheet.css">
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:37%;max-width:37%;vertical-align:middle">
-                <img src="images/avatar.jpg" alt="avatar" style="width:100%;max-width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;display:block;margin:0 auto;">
-              </td>
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: left;">
-                  Ma Zilin 「马梓林」
-                </p>
-                <p class="toplinks" style="margin-top:4px; margin-bottom:8px;">
-                  <a href="">CV</a> &nbsp;/&nbsp;
-                  <a href="mailto:ma.zilin.dev@gmail.com">Email</a> &nbsp;/&nbsp;
-                  <a href="https://scholar.google.com">Scholar</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/ma-zilin">Github</a>
-                </p>
-                <p class="intro" style="margin:8px 0px;font-size:14px;line-height:1.6;">
-                  I am an undergraduate student at <a href="https://www.neu.edu.cn/">Northeastern University</a>, working toward physicalAGI — general-purpose robots that match human capability in the real world.
-                </p>
-                <p class="intro" style="margin:8px 0px;font-size:14px;line-height:1.6;">
-                  I build and connect the full stack: deep reinforcement learning, diffusion policies, and sim-to-real transfer, grounded by classical robotics and deployed with ROS 2.
-                </p>
-                <p class="intro" style="margin:8px 0px;font-size:14px;line-height:1.6;">
-                  Email: <a href="mailto:ma.zilin.dev@gmail.com">ma.zilin.dev@gmail.com</a>
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:8px;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:12px 16px 4px;width:100%;vertical-align:middle">
-                <h2>News</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:8px;width:100%;vertical-align:middle">
-                <ul>
-                  <li><strong>[06/2026]</strong> Added on-device translation to Harmonic for Hacker News.</li>
-                  <li><strong>[04/2026]</strong> Completed Arduino-Based Remote Control and Distance Warning System.</li>
-                </ul>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:8px;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:12px 16px 4px;width:100%;vertical-align:middle">
-                <h2>Projects</h2>
-              </td>
-            </tr>
-          </tbody></table>
-            <table class="projects" style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr onmouseout="arduino_stop()" onmouseover="arduino_start()">
-  <td style="padding:16px;width:20%;vertical-align:middle">
-    <div class="one">
-      <div class="two" id='arduino_image'>
-        <img src='images/arduino_b_after.gif' width=100%>
-      </div>
-      <img src='images/arduino_b_before.jpg' width=100%>
-    </div>
-    <script type="text/javascript">
-      function arduino_start() {
-        document.getElementById('arduino_image').style.opacity = "1";
-      }
+    <main class="container">
+      <section id="about" class="hero">
+        <h1 class="hero-title">
+          Ma Zilin
+          <span class="hero-title-sep" aria-hidden="true">|</span>
+          <span class="hero-title-cn">马梓林</span>
+        </h1>
 
-      function arduino_stop() {
-        document.getElementById('arduino_image').style.opacity = "0";
-      }
-      arduino_stop()
-    </script>
-  </td>
-  <td style="padding:8px;width:80%;vertical-align:middle">
-    <a href="#">
-      <span class="papertitle">Arduino-Based Remote Control and Distance Warning System</span>
-    </a>
-    <p></p>
-    <p>Built on Arduino UNO with MPU6500 gyroscope, HC-SR04 ultrasonic sensor, and SG90 servo. MPU6500 enables tilt-based servo control; HC-SR04 triggers autonomous obstacle avoidance. Bare-metal programming — a first step from embedded control toward embodied intelligence.</p>
-    <p><a href="https://github.com/ma-zilin/ArduinoRobotics/tree/main/b-self-balance">GitHub</a></p>
-  </td>
-</tr>
+        <div class="bio">
+          <p>
+            I am a Software Engineering undergraduate at
+            <a href="https://www.neu.edu.cn/" target="_blank" rel="noopener noreferrer">Northeastern University</a>,
+            working toward physicalAGI — general-purpose robots that perceive, reason, and act reliably in the physical world.
+          </p>
+          <p>
+            My current focus centers on Vision-Language Models (VLM) and Robot-Use Agents (RUA),
+            bridging multimodal perception and reasoning with real-world robotic execution.
+          </p>
+        </div>
 
-              <tr onmouseout="harmonic_stop()" onmouseover="harmonic_start()">
-                <td style="padding:16px;width:20%;vertical-align:middle">
-                  <div class="one">
-                    <div class="two" id='harmonic_image'>
-                      <img src='images/Harmonic_screenshot.jpg' width=100%>
-                    </div>
-                    <img src='images/harmonic_icon.png' width=100%>
-                  </div>
-                  <script type="text/javascript">
-                    function harmonic_start() {
-                      document.getElementById('harmonic_image').style.opacity = "1";
-                    }
-                    function harmonic_stop() {
-                      document.getElementById('harmonic_image').style.opacity = "0";
-                    }
-                    harmonic_stop()
-                  </script>
-                </td>
-                <td style="padding:8px;width:80%;vertical-align:middle">
-                  <a href="https://github.com/ma-zilin/Harmonic-HN-Translate">
-                    <span class="papertitle">Harmonic for Hacker News with Translation</span>
-                  </a>
-                  <p></p>
-                  <p>
-                    A fork of <a href="https://github.com/SimonHalvdansson/Harmonic-HN">Harmonic-HN</a> by Simon Halvdansson, adding on-device translation via Google ML Kit. Supports 50 languages, bilingual and overlay display modes, all running offline for privacy. Working toward graceful auto-translation and LLM-based translation API support.
-                  </p>
-                  <p><a href="https://github.com/ma-zilin/Harmonic-HN-Translate">GitHub</a></p>
-                </td>
-              </tr>
+        <div class="hero-links">
+          <a href="mailto:ma.zilin.dev@gmail.com">Email</a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a class="ext" href="https://github.com/ma-zilin" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
 
-          </tbody></table>
+      <section id="focus" class="section">
+        <h2>Focus</h2>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:right;font-size:small;">
-                  Website template from <a href="https://tairanhe.com/">here</a> and <a href="https://jonbarron.info/">here</a>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </table>
+        <ul class="focus-list">
+          <li class="focus-item">
+            <span class="focus-tag">VLM</span>
+            <div class="focus-body">
+              <h3>Vision-Language Models</h3>
+              <p>
+                Multimodal perception, spatial reasoning, and visual grounding that enable robots to understand open-world environments and task instructions.
+              </p>
+            </div>
+          </li>
+
+          <li class="focus-item">
+            <span class="focus-tag">RUA</span>
+            <div class="focus-body">
+              <h3>Robot-Use Agents</h3>
+              <p>
+                Agentic harnesses and closed-loop execution architectures that bridge foundation models with physical sensors, classical control, and ROS 2 robotics stacks.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="vision" class="section">
+        <h2>Long-Term</h2>
+        <p class="vision-copy">
+          In the long run, I aspire to grow into a full-stack robotics engineer — able to design, build, and debug a robot from the ground up:
+        </p>
+
+        <ol class="stack-list">
+          <li class="stack-item">
+            <span class="stack-index">01</span>
+            <div class="stack-body">
+              <span class="stack-name">Mechanics &amp; Electronics</span>
+              <span class="stack-detail">CAD modeling, actuation, PCB layout</span>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-index">02</span>
+            <div class="stack-body">
+              <span class="stack-name">Embedded Systems</span>
+              <span class="stack-detail">Real-time firmware, drivers, hardware buses</span>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-index">03</span>
+            <div class="stack-body">
+              <span class="stack-name">Control &amp; Estimation</span>
+              <span class="stack-detail">Low-level motion control, sensing, state estimation</span>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-index">04</span>
+            <div class="stack-body">
+              <span class="stack-name">Simulation &amp; Systems</span>
+              <span class="stack-detail">Physics simulation, data pipelines, ROS 2 integration</span>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-index">05</span>
+            <div class="stack-body">
+              <span class="stack-name">Models &amp; Evaluation</span>
+              <span class="stack-detail">Training, on-robot deployment, closed-loop evaluation</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <footer id="contact" class="section footer">
+        <h2>Contact</h2>
+
+        <p class="contact-copy">
+          Always open to discussions on embodied AI, robotics, and research collaborations.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:ma.zilin.dev@gmail.com">ma.zilin.dev@gmail.com</a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a class="ext" href="https://github.com/ma-zilin" target="_blank" rel="noopener noreferrer">github.com/ma-zilin</a>
+        </div>
+
+        <div class="footer-meta">
+          <span>© 2026 Ma Zilin</span>
+        </div>
+      </footer>
+    </main>
   </body>
 </html>
