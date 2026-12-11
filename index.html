@@ -5,13 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Ma Zilin">
     <meta name="description" content="Ma Zilin — Software Engineering undergraduate at Northeastern University working toward physicalAGI: VLM and RUA.">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ma Zilin | 马梓林">
+    <meta property="og:description" content="Software Engineering undergraduate at Northeastern University working toward physicalAGI: VLM and RUA.">
+    <meta property="og:url" content="https://ma-zilin.github.io/">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://ma-zilin.github.io/">
     <title>Ma Zilin | 马梓林</title>
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
     <link rel="stylesheet" href="stylesheet.css">
   </head>
 
   <body>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+    </button>
     <main class="container">
       <section id="about" class="hero">
         <h1 class="hero-title">
@@ -36,6 +47,8 @@
           <a href="mailto:ma.zilin.dev@gmail.com">Email</a>
           <span class="dot" aria-hidden="true">·</span>
           <a class="ext" href="https://github.com/ma-zilin" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a href="writing/">Writing</a>
         </div>
       </section>
 
@@ -128,5 +141,6 @@
         </div>
       </footer>
     </main>
+    <script src="theme.js" defer></script>
   </body>
 </html>
